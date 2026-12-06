@@ -26,7 +26,7 @@ class Conflicts {
 			<p>
 				<b>
 					<?php esc_html_e(
-						'Email Deliverability has detected multiple active SMTP plugins.',
+						'Site Mailer has detected multiple active SMTP plugins.',
 						'site-mailer'
 					); ?>
 				</b>

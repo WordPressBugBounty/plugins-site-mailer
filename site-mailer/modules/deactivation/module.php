@@ -74,7 +74,7 @@ class Module extends Module_Base {
 		<div id="site-mailer-deactivation-modal" class="site-mailer-deactivation-modal">
 			<div class="site-mailer-deactivation-content">
 				<h4>
-					<?php esc_html_e( 'If you have a moment, please share why you are deactivating Email Deliverability:', 'site-mailer' ); ?>
+					<?php esc_html_e( 'If you have a moment, please share why you are deactivating Site Mailer:', 'site-mailer' ); ?>
 				</h4>
 
 				<div class="site-mailer-feedback-options">

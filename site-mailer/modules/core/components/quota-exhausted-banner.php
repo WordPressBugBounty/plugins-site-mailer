@@ -54,7 +54,7 @@ class Quota_Exhausted_Banner {
 		>
 			<p class="primary-heading">
 				<?php esc_html_e(
-					'Email Deliverability has reached the maximum email limit.',
+					'Site Mailer has reached the maximum email limit.',
 					'site-mailer'
 				); ?>
 			</p>

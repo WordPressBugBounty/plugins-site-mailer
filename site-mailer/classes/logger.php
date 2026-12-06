@@ -19,9 +19,9 @@ class Logger {
 		$function = $backtrace[2]['function'];
 
 		if ( $class ) {
-			$message = '[Email Deliverability]: ' . $log_level . ' in ' . "$class$type$function()" . ': ' . $message;
+			$message = '[Site Mailer]: ' . $log_level . ' in ' . "$class$type$function()" . ': ' . $message;
 		} else {
-			$message = '[Email Deliverability]: ' . $log_level . ' in ' . "$function()" . ': ' . $message;
+			$message = '[Site Mailer]: ' . $log_level . ' in ' . "$function()" . ': ' . $message;
 		}
 
 		error_log( $message ); // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log

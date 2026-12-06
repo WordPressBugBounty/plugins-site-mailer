@@ -261,27 +261,27 @@ class Module extends Module_Base {
 			],
 			'close_post_connect_modal' => [
 				'type' => 'boolean',
-				'description' => _x( 'Email Deliverability Close Post Connect Modal', 'Description for API usage. no need to translate', 'site-mailer' ),
+				'description' => _x( 'Site Mailer Close Post Connect Modal', 'Description for API usage. no need to translate', 'site-mailer' ),
 			],
 			'from_name' => [
 				'type' => 'string',
-				'description' => _x( 'Email Deliverability From Email', 'Description for API usage. no need to translate', 'site-mailer' ),
+				'description' => _x( 'Site Mailer From Email', 'Description for API usage. no need to translate', 'site-mailer' ),
 			],
 			'reply_to_email' => [
 				'type' => 'string',
-				'description' => _x( 'Email Deliverability Reply Email', 'Description for API usage. no need to translate', 'site-mailer' ),
+				'description' => _x( 'Site Mailer Reply Email', 'Description for API usage. no need to translate', 'site-mailer' ),
 			],
 			'sender_domain' => [
 				'type' => 'string',
-				'description' => _x( 'Email Deliverability Sender Domain', 'Description for API usage. no need to translate', 'site-mailer' ),
+				'description' => _x( 'Site Mailer Sender Domain', 'Description for API usage. no need to translate', 'site-mailer' ),
 			],
 			'sender_email_prefix' => [
 				'type' => 'string',
-				'description' => _x( 'Email Deliverability Sender Mail Prefix', 'Description for API usage. no need to translate', 'site-mailer' ),
+				'description' => _x( 'Site Mailer Sender Mail Prefix', 'Description for API usage. no need to translate', 'site-mailer' ),
 			],
 			'custom_domain_dns_records' => [
 				'type' => 'string',
-				'description' => _x( 'Email Deliverability custom domain DNS records', 'Description for API usage. no need to translate', 'site-mailer' ),
+				'description' => _x( 'Site Mailer custom domain DNS records', 'Description for API usage. no need to translate', 'site-mailer' ),
 			],
 			'verification_started' => [
 				'type' => 'boolean',

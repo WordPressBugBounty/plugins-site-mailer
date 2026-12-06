@@ -1,14 +1,14 @@
-=== Email Deliverability - SMTP Replacement, Email API Deliverability & Email Log ===
+=== Site Mailer - SMTP Replacement, Email API Deliverability & Email Log ===
 Contributors: elemntor
 Tags: email, email log, SMTP, email API, sender
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 1.4.8
+Stable tag: 1.4.9
 License: GPL-3
 License URI: https://www.gnu.org/licenses/gpl-3.0.en.html
 
-Effortlessly manage transactional emails with Email Deliverability. High deliverability, logs and statistics, and no SMTP plugins needed.
+Effortlessly manage transactional emails with Site Mailer. High deliverability, logs and statistics, and no SMTP plugins needed.
 
 == Description ==
 
@@ -28,7 +28,7 @@ Ensure your emails consistently reach your audience's inboxes with optimized sen
 
 = Use your custom domain =
 
-Send emails with your custom domain — or get started quickly with our default email so no email will be lost once you start working with Email Deliverability.
+Send emails with your custom domain — or get started quickly with our default email so no email will be lost once you start working with Site Mailer.
 
 = No integration or SMTP plugin needed =
 
@@ -124,6 +124,9 @@ You can report security bugs through the Patchstack Vulnerability Disclosure Pro
 5. Custom Domain Authentication Wizard - Guides you through adding a custom domain with DNS settings.
 
 == Changelog ==
+= 1.4.9 - 2026-12-03 =
+* Tweak: Renamed "Email Deliverability" to "Site Mailer" across the plugin UI and readme
+
 = 1.4.8 - 2026-11-17 =
 * Tweak: Moved the plugin menu under the WordPress Settings menu
 * Tweak: Renamed the plugin to "Site Mailer" across the menu, sidebar, and readme
@@ -147,7 +150,7 @@ You can report security bugs through the Patchstack Vulnerability Disclosure Pro
 
 = 1.4.3 - 2026-02-17 =
 * Tweak: Enabled display of WordPress admin notices for better visibility
-* Fix: Resolved an issue where logs failed to update in specific Email Deliverability cases
+* Fix: Resolved an issue where logs failed to update in specific Site Mailer cases
 
 = 1.4.2 - 2026-01-28 =
 * Tweak: Security enhancements for access control
